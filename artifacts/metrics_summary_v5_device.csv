@@ -1,0 +1,7 @@
+experiment,features,model,cv_mean,cv_std,note,cv_overall
+ridge_tfidf_tabular,tfidf(word+char)+numeric+onehot+te_username(nested),Ridge(alpha=5.0),1.49928,0.01781,FASE 4 pembanding wajib,1.49939
+lgb_v3,numeric+media+te_username+dens+nbr+txt_stack (device-free),LightGBM x3 seed,1.33864,0.02163,ES inner-split,1.33881
+catboost_v3,numeric+media+te_username+dens+nbr+txt_stack (device-free),CatBoost,1.33931,0.02159,FASE 5 v3; ES inner-split,1.33948
+hurdle_v3,fitur v3 (device-free),"LGBM binary x LGBM reg(y>0), 3 seed",1.33419,0.02053,E1,1.33435
+blend_nnls_nested_v3,ridge+lgb+catboost+hurdle,NNLS tanpa intercept,1.32952,0.02058,gain vs hurdle +0.00467,1.32968
+final_v3,ridge+lgb+catboost+hurdle,nnls_blend(ridge+lgb+catboost+hurdle),1.32952,0.02058,SERI_RULE=paired,1.32968

@@ -1,0 +1,30 @@
+# Competition data (download from the platform, never commit)
+train.csv
+test.csv
+sample_submission.csv
+*.parquet
+*.npy
+*.npz
+
+# Model checkpoints & large artifacts
+*.pt
+*.pth
+*.cbm
+*.pkl
+*.joblib
+catboost_info/
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+*.egg-info/
+
+# OS / IDE
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
